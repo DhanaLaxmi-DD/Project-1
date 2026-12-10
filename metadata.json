@@ -1,0 +1,6 @@
+{
+  "name": "The Lost & Found Detective",
+  "description": "A playful community Lost & Found bulletin board with quiet background AI photo matching and ownership verification across campuses, transit hubs, and local venues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
